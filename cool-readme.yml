@@ -1,0 +1,16 @@
+# Settings: https://github.com/pedrocatalao/github-cool-readme#settings
+user: John-Abdelsayed
+show: [summary, languages, contributions, weekly, streaks, about, repos, downloads]
+count:
+  private: true
+  orgs: true
+look:
+  style: classic
+  color: github
+  background: none
+cards:
+  about:
+    headline: "Founder - Digital Transformation Innovators Group (DTIG), a consulting services company specializing in digital transformation."
+    lines:
+      - "Founder - VisualQ, a R&D partnership focusing on emerging technologies."
+      - "Founder - Insightful Health, a healthcare-oriented startup with products in the hand sanitation realm."
